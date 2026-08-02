@@ -8,17 +8,6 @@ Aplikasi Flutter yang dapat mengenali jenis makanan dari foto menggunakan machin
 
 ---
 
-## 📸 Demo
-
-<p align="center">
-  <img src="docs/screenshot-home.png" width="250" alt="Home Page" />
-  <img src="docs/screenshot-result.png" width="250" alt="Result Page" />
-</p>
-
-> **Catatan:** Screenshot belum tersedia. Lihat bagian [Catatan untuk Kontributor](#catatan-untuk-kontributor) di bawah.
-
----
-
 ## ✨ Fitur Utama
 
 - 📷 **Ambil foto makanan** langsung dari kamera device
