@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:submission/controller/classifier_controller.dart';
-import 'package:submission/ui/result_page.dart';
+import 'package:foodlens/controller/classifier_controller.dart';
+import 'package:foodlens/ui/result_page.dart';
 
 class HomeController extends ChangeNotifier {
   String? _imagePath;

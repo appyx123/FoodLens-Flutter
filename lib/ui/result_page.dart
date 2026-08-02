@@ -1,9 +1,9 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
-import 'package:submission/controller/classifier_controller.dart';
-import 'package:submission/controller/meal.dart';
-import 'package:submission/controller/meal_service.dart';
-import 'package:submission/widget/classification_item.dart';
+import 'package:foodlens/controller/classifier_controller.dart';
+import 'package:foodlens/controller/meal.dart';
+import 'package:foodlens/controller/meal_service.dart';
+import 'package:foodlens/widget/classification_item.dart';
 
 class ResultPage extends StatelessWidget {
   final ClassificationResult result;

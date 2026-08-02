@@ -3,8 +3,8 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:image_cropper/image_cropper.dart';
-import 'package:submission/controller/home_controller.dart';
-import 'package:submission/controller/classifier_controller.dart';
+import 'package:foodlens/controller/home_controller.dart';
+import 'package:foodlens/controller/classifier_controller.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});

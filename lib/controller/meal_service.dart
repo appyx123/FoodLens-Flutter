@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:http/http.dart' as http;
-import 'package:submission/controller/meal.dart';
+import 'package:foodlens/controller/meal.dart';
 
 /// Service for fetching meal data from TheMealDB free API.
 class MealService {

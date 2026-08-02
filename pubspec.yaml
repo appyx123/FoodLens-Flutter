@@ -1,5 +1,5 @@
-name: submission
-description: "A new Flutter project."
+name: foodlens
+description: "Aplikasi pengenalan makanan berbasis ML yang mengklasifikasikan foto makanan menggunakan TensorFlow Lite dan menampilkan resep terkait dari TheMealDB API."
 
 publish_to: "none"
 
